@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Dodo",
+  "scopeName": "source.dodo",
+  "patterns": [
+    {
+      "name": "keyword.control.dodo",
+      "match": "\\b(intent|intentface|flock|static|extends|nest|return|if|elif|else|for|while|import|write|read|find|contains|sort|reverse|inspect|silent|on|off|retry)\\b"
+    },
+    {
+      "name": "storage.type.dodo",
+      "match": "\\b(let|set|accepts|coerce|validate|fallback|needs)\\b"
+    },
+    {
+      "name": "entity.name.function.dodo",
+      "match": "\\bnest\\s+([A-Za-z_][A-Za-z0-9_]*)"
+    },
+    {
+      "name": "entity.name.type.dodo",
+      "match": "\\b(flock|intent|intentface)\\s+([A-Z][A-Za-z0-9_]*)"
+    },
+    {
+      "name": "constant.numeric.dodo",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    },
+    {
+      "name": "string.quoted.double.dodo",
+      "begin": "\"",
+      "end": "\""
+    },
+    {
+      "name": "comment.line.number-sign.dodo",
+      "match": "#.*$"
+    },
+    {
+      "name": "keyword.operator.dodo",
+      "match": "(\\+|-|\\*|/|==|!=|<=|>=|<|>|=|~)"
+    }
+  ]
+}

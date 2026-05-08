@@ -1,0 +1,10 @@
+{
+  "iconDefinitions": {
+    "dodo": {
+      "iconPath": "./dodo.svg"
+    }
+  },
+  "fileExtensions": {
+    "dodo": "dodo"
+  }
+}

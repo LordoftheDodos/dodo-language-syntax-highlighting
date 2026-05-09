@@ -1,7 +1,6 @@
 {
   "name": "dodo",
   "displayName": "Dodo Language Syntax Highlighting",
-  "publisher": "LordoftheDodos",
   "description": "Official VS Code support for Dodo — a modern structured programming language featuring intents, flocks, nests, and expressive type-safe syntax.",
   "version": "0.0.1",
   "engines": {
@@ -15,16 +14,12 @@
         "id": "dodo",
         "aliases": ["Dodo", "dodo"],
         "extensions": [".dodo"],
-        "configuration": "./language-configuration.json"
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./fileicons/dodo.svg",
+          "dark": "./fileicons/dodo.svg"
+        }
     }],
-
-    "iconThemes": [
-      {
-        "id": "dodo-icons",
-        "label": "Dodo Icons",
-        "path": "./fileicons/dodo-icon-theme.json"
-      }
-    ],
 
     "grammars": [{
       "language": "dodo",
@@ -34,6 +29,6 @@
   },
   "repository": {
   "type": "git",
-  "url": "https://github.com/yourusername/dodo-vscode"
+  "url": "https://github.com/LordoftheDodos/dodo-language-syntax-highlighting"
   }
 }
